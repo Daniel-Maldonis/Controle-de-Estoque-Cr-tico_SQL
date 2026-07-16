@@ -1,0 +1,17 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Database exports and local backups
+*.bak
+*.backup
+*.dump
+*.sql.gz
+
+# Editor settings
+.vscode/
+.idea/
+
+# Temporary files
+tmp/
+*.tmp
